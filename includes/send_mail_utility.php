@@ -11,8 +11,8 @@ require_once __DIR__ . '/../vendor/src/SMTP.php'; // Required for SMTP sending
 
 // Note: Replace these placeholders with your actual SMTP server details (e.g., Gmail, SendGrid)
 define('MAIL_HOST', 'smtp.gmail.com');          // Example: SMTP server address
-define('MAIL_USERNAME', 'lakkibhat297@gmail.com'); // Your email address
-define('MAIL_PASSWORD', 'yiae sqtz fyru vpxm');   // Your unique app password (NOT your login password)
+define('MAIL_USERNAME', 'your_email'); // Your email address
+define('MAIL_PASSWORD', 'app_password');   // Your unique app password (NOT your login password)
 define('MAIL_PORT', 587);                       // Standard TLS port
 define('MAIL_SENDER', 'FESdmIT Admin');         // Name that appears as the sender
 
